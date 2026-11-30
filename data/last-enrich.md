@@ -1,14 +1,14 @@
-# Enrichment 2026-11-23T15:51
+# Enrichment 2026-11-30T16:45
 
-- runway data: 63 of 68 airports (4 new) - section hit its sub-budget
-- aircraft registrations cached: 114 (20 new) - section hit its sub-budget
-- flight numbers in type history: 54 of 4673 candidates
-- rotation cursor: 54/4673, full rounds: 0
+- runway data: 67 of 68 airports (4 new) - section hit its sub-budget
+- aircraft registrations cached: 134 (20 new) - section hit its sub-budget
+- flight numbers in type history: 71 of 4673 candidates
+- rotation cursor: 71/4673, full rounds: 0
 - API units used this run: 60 of cap 60
 - units per section: runways 8/8, registrations 20/20, rotation 32/remainder
 - NOTE: run stopped early to protect your quota
 
-## Mixed fleet confirmed (42)
+## Mixed fleet confirmed (53)
 - 3V5TR
 - A088UA
 - A09UQ

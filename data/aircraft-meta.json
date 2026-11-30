@@ -896,5 +896,158 @@
   "airline": "EasyJet Europe",
   "built": null,
   "fetched": "2026-11-23"
+ },
+ "OE-LSN": null,
+ "EC-ILP": {
+  "reg": "EC-ILP",
+  "model": "A321",
+  "typeCode": "Airbus A321",
+  "airline": "Iberia",
+  "built": "2002-03-27",
+  "fetched": "2026-11-30"
+ },
+ "EC-NVS": {
+  "reg": "EC-NVS",
+  "model": "A20N",
+  "typeCode": "Airbus A320 NEO",
+  "airline": "Iberia",
+  "built": null,
+  "fetched": "2026-11-30"
+ },
+ "EC-OCS": {
+  "reg": "EC-OCS",
+  "model": "A20N",
+  "typeCode": "Airbus A320 NEO",
+  "airline": "Iberia",
+  "built": null,
+  "fetched": "2026-11-30"
+ },
+ "PH-AXG": {
+  "reg": "PH-AXG",
+  "model": "A21N",
+  "typeCode": "Airbus A321 NEO",
+  "airline": "KLM",
+  "built": null,
+  "fetched": "2026-11-30"
+ },
+ "PH-AXF": {
+  "reg": "PH-AXF",
+  "model": "A21N",
+  "typeCode": "Airbus A321 NEO",
+  "airline": "KLM",
+  "built": null,
+  "fetched": "2026-11-30"
+ },
+ "PH-AXT": {
+  "reg": "PH-AXT",
+  "model": "A21N",
+  "typeCode": "Airbus A321 NEO",
+  "airline": "KLM",
+  "built": null,
+  "fetched": "2026-11-30"
+ },
+ "PH-YHG": {
+  "reg": "PH-YHG",
+  "model": "A21N",
+  "typeCode": "Airbus A321 NEO",
+  "airline": "Transavia",
+  "built": "2026-06-18",
+  "fetched": "2026-11-30"
+ },
+ "PH-YHZ": {
+  "reg": "PH-YHZ",
+  "model": "A21N",
+  "typeCode": "Airbus A321 NEO",
+  "airline": "Transavia",
+  "built": "2023-11-22",
+  "fetched": "2026-11-30"
+ },
+ "PH-EXW": {
+  "reg": "PH-EXW",
+  "model": "E175",
+  "typeCode": "Embraer 175",
+  "airline": "KLM Cityhopper",
+  "built": null,
+  "fetched": "2026-11-30"
+ },
+ "PH-EZP": {
+  "reg": "PH-EZP",
+  "model": "E190",
+  "typeCode": "Embraer 190",
+  "airline": "KLM Cityhopper",
+  "built": null,
+  "fetched": "2026-11-30"
+ },
+ "D-AIZX": {
+  "reg": "D-AIZX",
+  "model": "A320",
+  "typeCode": "Airbus A320 (Sharklets)",
+  "airline": "Lufthansa",
+  "built": "2013-08-06",
+  "fetched": "2026-11-30"
+ },
+ "D-AILH": {
+  "reg": "D-AILH",
+  "model": "A319",
+  "typeCode": "Airbus A319",
+  "airline": "Lufthansa",
+  "built": "1997-01-09",
+  "fetched": "2026-11-30"
+ },
+ "D-AISI": {
+  "reg": "D-AISI",
+  "model": "A321",
+  "typeCode": "Airbus A321",
+  "airline": "Lufthansa",
+  "built": "2007-12-04",
+  "fetched": "2026-11-30"
+ },
+ "D-AILL": {
+  "reg": "D-AILL",
+  "model": "A319",
+  "typeCode": "Airbus A319",
+  "airline": "Lufthansa",
+  "built": "1997-05-27",
+  "fetched": "2026-11-30"
+ },
+ "D-AIUI": {
+  "reg": "D-AIUI",
+  "model": "A320",
+  "typeCode": "Airbus A320 (Sharklets)",
+  "airline": "Lufthansa",
+  "built": "2014-09-08",
+  "fetched": "2026-11-30"
+ },
+ "D-AINP": {
+  "reg": "D-AINP",
+  "model": "A20N",
+  "typeCode": "Airbus A320 (Sharklets)",
+  "airline": "Lufthansa",
+  "built": "2018-12-13",
+  "fetched": "2026-11-30"
+ },
+ "PH-BXN": {
+  "reg": "PH-BXN",
+  "model": "B738",
+  "typeCode": "Boeing 737",
+  "airline": "KLM",
+  "built": "2000-12-01",
+  "fetched": "2026-11-30"
+ },
+ "PH-EXZ": {
+  "reg": "PH-EXZ",
+  "model": "E175",
+  "typeCode": "Embraer 175",
+  "airline": "KLM Cityhopper",
+  "built": "2018-04-17",
+  "fetched": "2026-11-30"
+ },
+ "OE-LKD": {
+  "reg": "OE-LKD",
+  "model": "A319",
+  "typeCode": "Airbus A319",
+  "airline": "EasyJet Europe",
+  "built": "2008-11-19",
+  "fetched": "2026-11-30"
  }
 }

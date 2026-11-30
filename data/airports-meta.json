@@ -1018,5 +1018,70 @@
   "narrowbody_ok": true,
   "widebody_ok": false,
   "fetched": "2026-11-23"
+ },
+ "KJFK": {
+  "icao": "KJFK",
+  "iata": "JFK",
+  "name": "New York John F Kennedy",
+  "country": "United States",
+  "tz": "America/New_York",
+  "elevation_ft": 13,
+  "runway_count": 8,
+  "longest_runway_ft": 14514,
+  "surfaces": [
+   "Concrete",
+   "Asphalt"
+  ],
+  "narrowbody_ok": true,
+  "widebody_ok": true,
+  "fetched": "2026-11-30"
+ },
+ "KLAX": {
+  "icao": "KLAX",
+  "iata": "LAX",
+  "name": "Los Angeles",
+  "country": "United States",
+  "tz": "America/Los_Angeles",
+  "elevation_ft": 125,
+  "runway_count": 8,
+  "longest_runway_ft": 12077,
+  "surfaces": [
+   "Concrete"
+  ],
+  "narrowbody_ok": true,
+  "widebody_ok": true,
+  "fetched": "2026-11-30"
+ },
+ "LCLK": {
+  "icao": "LCLK",
+  "iata": "LCA",
+  "name": "Larnarca Larnaca",
+  "country": "Cyprus",
+  "tz": "Asia/Nicosia",
+  "elevation_ft": 8,
+  "runway_count": 2,
+  "longest_runway_ft": 9984,
+  "surfaces": [
+   "Asphalt"
+  ],
+  "narrowbody_ok": true,
+  "widebody_ok": true,
+  "fetched": "2026-11-30"
+ },
+ "LEIB": {
+  "icao": "LEIB",
+  "iata": "IBZ",
+  "name": "Ibiza Town Ibiza",
+  "country": "Spain",
+  "tz": "Europe/Madrid",
+  "elevation_ft": 24,
+  "runway_count": 2,
+  "longest_runway_ft": 9167,
+  "surfaces": [
+   "Asphalt"
+  ],
+  "narrowbody_ok": true,
+  "widebody_ok": true,
+  "fetched": "2026-11-30"
  }
 }
