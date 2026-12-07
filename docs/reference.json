@@ -2,9 +2,9 @@
  "_what_this_is": "RouteWatch community reference set. Reference data only: airline names, type aliases, airport coordinates and fleet definitions. Contains no flights, no flight numbers, no departure times and no schedule data of any kind.",
  "_why_it_is_shareable": "These are either public facts or user-authored configuration, not API Contents. That is why this file is independent of the AeroDataBox permission question tracked in issue #1.",
  "_how_to_contribute": "Open a pull request against docs/reference.json. Maintainers can preview a contribution with: node scripts/export-reference.mjs --merge <file>, which reports what it would add and flags any disagreement instead of applying it.",
- "generated": "2026-11-30T16:43:30.282Z",
+ "generated": "2026-12-07T16:47:13.810Z",
  "counts": {
-  "airlines": 220,
+  "airlines": 235,
   "airports": 68,
   "fleet": 7,
   "near_match": 12
@@ -13,7 +13,7 @@
   "HV": {
    "name": "Transavia",
    "first_seen": "2026-08-14",
-   "last_seen": "2026-11-18",
+   "last_seen": "2026-11-30",
    "sources": [
     "manual"
    ]
@@ -21,7 +21,7 @@
   "KL": {
    "name": "KLM",
    "first_seen": "2026-08-14",
-   "last_seen": "2026-11-18",
+   "last_seen": "2026-11-30",
    "sources": [
     "manual"
    ]
@@ -29,7 +29,7 @@
   "SK": {
    "name": "SAS",
    "first_seen": "2026-08-14",
-   "last_seen": "2026-11-18",
+   "last_seen": "2026-11-30",
    "sources": [
     "manual"
    ]
@@ -37,7 +37,7 @@
   "LX": {
    "name": "SWISS",
    "first_seen": "2026-08-14",
-   "last_seen": "2026-11-18",
+   "last_seen": "2026-11-30",
    "sources": [
     "manual"
    ]
@@ -45,7 +45,7 @@
   "U2": {
    "name": "easyJet",
    "first_seen": "2026-08-14",
-   "last_seen": "2026-11-18",
+   "last_seen": "2026-11-30",
    "sources": [
     "manual"
    ]
@@ -53,7 +53,7 @@
   "VY": {
    "name": "Vueling",
    "first_seen": "2026-08-14",
-   "last_seen": "2026-11-18",
+   "last_seen": "2026-11-30",
    "sources": [
     "manual"
    ]
@@ -73,7 +73,7 @@
     "British Airways"
    ],
    "first_seen": "2026-08-14",
-   "last_seen": "2026-11-18",
+   "last_seen": "2026-11-30",
    "sources": [
     "manual"
    ]
@@ -81,7 +81,7 @@
   "IB": {
    "name": "Iberia",
    "first_seen": "2026-08-14",
-   "last_seen": "2026-11-18",
+   "last_seen": "2026-11-30",
    "sources": [
     "manual"
    ]
@@ -89,7 +89,7 @@
   "LH": {
    "name": "Lufthansa",
    "first_seen": "2026-08-14",
-   "last_seen": "2026-11-18",
+   "last_seen": "2026-11-30",
    "sources": [
     "manual"
    ]
@@ -97,7 +97,7 @@
   "AF": {
    "name": "Air France",
    "first_seen": "2026-08-14",
-   "last_seen": "2026-11-18",
+   "last_seen": "2026-11-30",
    "sources": [
     "manual"
    ]
@@ -109,7 +109,7 @@
     "LOT - Polish Airlines"
    ],
    "first_seen": "2026-08-14",
-   "last_seen": "2026-11-18",
+   "last_seen": "2026-11-30",
    "sources": [
     "manual"
    ]
@@ -117,7 +117,7 @@
   "NJE": {
    "name": "NetJets Europe",
    "first_seen": "2026-08-14",
-   "last_seen": "2026-11-18",
+   "last_seen": "2026-11-30",
    "sources": [
     "manual"
    ]
@@ -125,7 +125,7 @@
   "EK": {
    "name": "Emirates",
    "first_seen": "2026-08-14",
-   "last_seen": "2026-11-18",
+   "last_seen": "2026-11-30",
    "sources": [
     "manual"
    ]
@@ -133,7 +133,7 @@
   "UX": {
    "name": "Air Europa",
    "first_seen": "2026-08-14",
-   "last_seen": "2026-11-18",
+   "last_seen": "2026-11-30",
    "sources": [
     "manual"
    ]
@@ -141,7 +141,7 @@
   "AY": {
    "name": "Finnair",
    "first_seen": "2026-08-14",
-   "last_seen": "2026-11-18",
+   "last_seen": "2026-11-30",
    "sources": [
     "manual"
    ]
@@ -149,7 +149,7 @@
   "AZ": {
    "name": "ITA",
    "first_seen": "2026-08-14",
-   "last_seen": "2026-11-18",
+   "last_seen": "2026-11-30",
    "sources": [
     "manual"
    ]
@@ -157,7 +157,7 @@
   "CX": {
    "name": "Cathay Pacific",
    "first_seen": "2026-08-14",
-   "last_seen": "2026-11-18",
+   "last_seen": "2026-11-30",
    "sources": [
     "manual"
    ]
@@ -165,7 +165,7 @@
   "A3": {
    "name": "Aegean",
    "first_seen": "2026-08-14",
-   "last_seen": "2026-11-18",
+   "last_seen": "2026-11-30",
    "sources": [
     "manual"
    ]
@@ -173,7 +173,7 @@
   "DY": {
    "name": "Norwegian Air Shuttle",
    "first_seen": "2026-08-14",
-   "last_seen": "2026-11-18",
+   "last_seen": "2026-11-30",
    "sources": [
     "manual"
    ]
@@ -181,7 +181,7 @@
   "UA": {
    "name": "United",
    "first_seen": "2026-08-14",
-   "last_seen": "2026-11-18",
+   "last_seen": "2026-11-30",
    "sources": [
     "manual"
    ]
@@ -189,15 +189,19 @@
   "GQ": {
    "name": "Sky Express",
    "first_seen": "2026-08-14",
-   "last_seen": "2026-11-18",
+   "last_seen": "2026-11-30",
    "sources": [
     "manual"
    ]
   },
   "QR": {
    "name": "Qatar",
+   "aka": [
+    "Qatar",
+    "Qatar Airways"
+   ],
    "first_seen": "2026-08-14",
-   "last_seen": "2026-11-18",
+   "last_seen": "2026-11-30",
    "sources": [
     "manual"
    ]
@@ -209,7 +213,7 @@
     "Brussels Airlines"
    ],
    "first_seen": "2026-08-14",
-   "last_seen": "2026-11-18",
+   "last_seen": "2026-11-30",
    "sources": [
     "manual"
    ]
@@ -217,7 +221,7 @@
   "TB": {
    "name": "TUI  Belgium",
    "first_seen": "2026-08-14",
-   "last_seen": "2026-11-18",
+   "last_seen": "2026-11-30",
    "sources": [
     "manual"
    ]
@@ -225,7 +229,7 @@
   "JFA": {
    "name": "Jetfly Aviation",
    "first_seen": "2026-08-14",
-   "last_seen": "2026-11-06",
+   "last_seen": "2026-11-30",
    "sources": [
     "manual"
    ]
@@ -233,7 +237,7 @@
   "FR": {
    "name": "Ryanair",
    "first_seen": "2026-08-14",
-   "last_seen": "2026-11-18",
+   "last_seen": "2026-11-30",
    "sources": [
     "manual"
    ]
@@ -241,7 +245,7 @@
   "UC": {
    "name": "LATAM Cargo Chile",
    "first_seen": "2026-08-14",
-   "last_seen": "2026-11-18",
+   "last_seen": "2026-11-30",
    "sources": [
     "manual"
    ]
@@ -257,7 +261,7 @@
   "X3": {
    "name": "TUIfly",
    "first_seen": "2026-08-14",
-   "last_seen": "2026-11-18",
+   "last_seen": "2026-11-30",
    "sources": [
     "manual"
    ]
@@ -265,7 +269,7 @@
   "EW": {
    "name": "Eurowings",
    "first_seen": "2026-08-14",
-   "last_seen": "2026-11-18",
+   "last_seen": "2026-11-30",
    "sources": [
     "manual"
    ]
@@ -285,7 +289,7 @@
     "Lufthansa City Airlines"
    ],
    "first_seen": "2026-08-14",
-   "last_seen": "2026-11-18",
+   "last_seen": "2026-11-30",
    "sources": [
     "manual"
    ]
@@ -309,19 +313,19 @@
   "V7": {
    "name": "Volotea",
    "first_seen": "2026-08-14",
-   "last_seen": "2026-11-18",
+   "last_seen": "2026-11-30",
    "sources": [
     "manual"
    ]
   },
   "3V": {
-   "name": "ASL  Belgium",
+   "name": "ASL Airlines Belgium",
    "aka": [
     "ASL Airlines Belgium",
     "ASL  Belgium"
    ],
    "first_seen": "2026-08-14",
-   "last_seen": "2026-11-18",
+   "last_seen": "2026-11-30",
    "sources": [
     "manual"
    ]
@@ -329,7 +333,7 @@
   "VS": {
    "name": "Virgin Atlantic",
    "first_seen": "2026-08-14",
-   "last_seen": "2026-11-18",
+   "last_seen": "2026-11-30",
    "sources": [
     "manual"
    ]
@@ -337,7 +341,7 @@
   "LS": {
    "name": "Jet2",
    "first_seen": "2026-08-14",
-   "last_seen": "2026-11-18",
+   "last_seen": "2026-11-30",
    "sources": [
     "manual"
    ]
@@ -373,7 +377,7 @@
   "RK": {
    "name": "Ryanair UK",
    "first_seen": "2026-08-14",
-   "last_seen": "2026-11-18",
+   "last_seen": "2026-11-30",
    "sources": [
     "manual"
    ]
@@ -381,7 +385,7 @@
   "WK": {
    "name": "Edelweiss Air",
    "first_seen": "2026-08-14",
-   "last_seen": "2026-11-18",
+   "last_seen": "2026-11-30",
    "sources": [
     "manual"
    ]
@@ -397,7 +401,7 @@
   "DE": {
    "name": "Condor",
    "first_seen": "2026-08-14",
-   "last_seen": "2026-11-18",
+   "last_seen": "2026-11-30",
    "sources": [
     "manual"
    ]
@@ -405,7 +409,7 @@
   "VJT": {
    "name": "VistaJet",
    "first_seen": "2026-08-14",
-   "last_seen": "2026-11-06",
+   "last_seen": "2026-11-30",
    "sources": [
     "manual"
    ]
@@ -429,7 +433,7 @@
   "TP": {
    "name": "TAP Air Portugal",
    "first_seen": "2026-08-14",
-   "last_seen": "2026-11-18",
+   "last_seen": "2026-11-30",
    "sources": [
     "manual"
    ]
@@ -445,7 +449,7 @@
   "GF": {
    "name": "Gulf Air",
    "first_seen": "2026-08-14",
-   "last_seen": "2026-11-06",
+   "last_seen": "2026-11-30",
    "sources": [
     "manual"
    ]
@@ -469,7 +473,7 @@
   "W4": {
    "name": "Wizz Air Malta",
    "first_seen": "2026-08-14",
-   "last_seen": "2026-11-18",
+   "last_seen": "2026-11-30",
    "sources": [
     "manual"
    ]
@@ -477,7 +481,7 @@
   "W6": {
    "name": "Wizz Air",
    "first_seen": "2026-08-14",
-   "last_seen": "2026-11-18",
+   "last_seen": "2026-11-30",
    "sources": [
     "manual"
    ]
@@ -493,7 +497,7 @@
   "W9": {
    "name": "Wizz Air UK",
    "first_seen": "2026-08-14",
-   "last_seen": "2026-11-18",
+   "last_seen": "2026-11-30",
    "sources": [
     "manual"
    ]
@@ -501,7 +505,7 @@
   "DL": {
    "name": "Delta Air Lines",
    "first_seen": "2026-08-14",
-   "last_seen": "2026-11-18",
+   "last_seen": "2026-11-30",
    "sources": [
     "manual"
    ]
@@ -509,7 +513,7 @@
   "A0": {
    "name": "BA Euroflyer",
    "first_seen": "2026-08-14",
-   "last_seen": "2026-11-18",
+   "last_seen": "2026-11-30",
    "sources": [
     "manual"
    ]
@@ -517,7 +521,7 @@
   "I2": {
    "name": "Iberia Express",
    "first_seen": "2026-08-14",
-   "last_seen": "2026-11-18",
+   "last_seen": "2026-11-30",
    "sources": [
     "manual"
    ]
@@ -533,7 +537,7 @@
   "NO": {
    "name": "Neos",
    "first_seen": "2026-08-14",
-   "last_seen": "2026-11-18",
+   "last_seen": "2026-11-30",
    "sources": [
     "manual"
    ]
@@ -569,7 +573,7 @@
     "Eurowings Discover"
    ],
    "first_seen": "2026-08-14",
-   "last_seen": "2026-11-18",
+   "last_seen": "2026-11-30",
    "sources": [
     "manual"
    ]
@@ -593,7 +597,7 @@
   "ET": {
    "name": "Ethiopian",
    "first_seen": "2026-08-14",
-   "last_seen": "2026-11-18",
+   "last_seen": "2026-11-30",
    "sources": [
     "manual"
    ]
@@ -617,7 +621,7 @@
   "EN": {
    "name": "Air Dolomiti",
    "first_seen": "2026-08-14",
-   "last_seen": "2026-11-18",
+   "last_seen": "2026-11-30",
    "sources": [
     "manual"
    ]
@@ -633,7 +637,7 @@
   "QY": {
    "name": "EAT Leipzig",
    "first_seen": "2026-08-14",
-   "last_seen": "2026-11-18",
+   "last_seen": "2026-11-30",
    "sources": [
     "manual"
    ]
@@ -641,7 +645,7 @@
   "DJ": {
    "name": "Star Air A/S",
    "first_seen": "2026-08-14",
-   "last_seen": "2026-11-18",
+   "last_seen": "2026-11-30",
    "sources": [
     "manual"
    ]
@@ -649,7 +653,7 @@
   "KU": {
    "name": "Kuwait",
    "first_seen": "2026-08-14",
-   "last_seen": "2026-11-18",
+   "last_seen": "2026-11-30",
    "sources": [
     "manual"
    ]
@@ -681,7 +685,7 @@
   "KJ": {
    "name": "Air Incheon",
    "first_seen": "2026-08-14",
-   "last_seen": "2026-11-18",
+   "last_seen": "2026-11-30",
    "sources": [
     "manual"
    ]
@@ -700,7 +704,7 @@
     "Turkish Airlines"
    ],
    "first_seen": "2026-08-14",
-   "last_seen": "2026-11-18",
+   "last_seen": "2026-11-30",
    "sources": [
     "manual"
    ]
@@ -722,13 +726,13 @@
    ]
   },
   "3S": {
-   "name": "AeroLogic",
+   "name": "3S",
    "aka": [
     "AeroLogic",
     "3S"
    ],
    "first_seen": "2026-08-14",
-   "last_seen": "2026-11-18",
+   "last_seen": "2026-11-30",
    "sources": [
     "manual"
    ]
@@ -740,7 +744,7 @@
     "Singapore Airlines"
    ],
    "first_seen": "2026-08-24",
-   "last_seen": "2026-11-18",
+   "last_seen": "2026-11-30",
    "sources": [
     "manual"
    ]
@@ -768,7 +772,7 @@
   "5X": {
    "name": "UPS",
    "first_seen": "2026-08-24",
-   "last_seen": "2026-11-18",
+   "last_seen": "2026-11-30",
    "sources": [
     "manual"
    ]
@@ -784,7 +788,7 @@
   "MH": {
    "name": "Malaysia",
    "first_seen": "2026-08-24",
-   "last_seen": "2026-11-18",
+   "last_seen": "2026-11-30",
    "sources": [
     "manual"
    ]
@@ -824,7 +828,7 @@
   "ABR": {
    "name": "ASL Airlines Ireland",
    "first_seen": "2026-08-24",
-   "last_seen": "2026-11-18",
+   "last_seen": "2026-11-30",
    "sources": [
     "manual"
    ]
@@ -832,7 +836,7 @@
   "TR": {
    "name": "Scoot",
    "first_seen": "2026-08-24",
-   "last_seen": "2026-11-18",
+   "last_seen": "2026-11-30",
    "sources": [
     "manual"
    ]
@@ -844,7 +848,7 @@
     "Sunclass"
    ],
    "first_seen": "2026-08-24",
-   "last_seen": "2026-11-06",
+   "last_seen": "2026-11-30",
    "sources": [
     "manual"
    ]
@@ -868,7 +872,7 @@
   "NZ": {
    "name": "Air New Zealand",
    "first_seen": "2026-08-24",
-   "last_seen": "2026-11-18",
+   "last_seen": "2026-11-30",
    "sources": [
     "manual"
    ]
@@ -876,7 +880,7 @@
   "GEC": {
    "name": "Lufthansa Cargo",
    "first_seen": "2026-08-24",
-   "last_seen": "2026-08-24",
+   "last_seen": "2026-11-30",
    "sources": [
     "manual"
    ]
@@ -892,7 +896,7 @@
   "WT": {
    "name": "Swiftair",
    "first_seen": "2026-08-24",
-   "last_seen": "2026-11-18",
+   "last_seen": "2026-11-30",
    "sources": [
     "manual"
    ]
@@ -932,7 +936,7 @@
   "CA": {
    "name": "Air China",
    "first_seen": "2026-08-24",
-   "last_seen": "2026-08-24",
+   "last_seen": "2026-11-30",
    "sources": [
     "manual"
    ]
@@ -940,7 +944,7 @@
   "CHZ": {
    "name": "CHZ",
    "first_seen": "2026-08-24",
-   "last_seen": "2026-08-24",
+   "last_seen": "2026-11-30",
    "sources": [
     "manual"
    ]
@@ -972,7 +976,7 @@
   "TH": {
    "name": "Raya",
    "first_seen": "2026-08-24",
-   "last_seen": "2026-11-18",
+   "last_seen": "2026-11-30",
    "sources": [
     "manual"
    ]
@@ -988,7 +992,7 @@
   "UO": {
    "name": "Hong Kong Express",
    "first_seen": "2026-08-24",
-   "last_seen": "2026-11-18",
+   "last_seen": "2026-11-30",
    "sources": [
     "manual"
    ]
@@ -996,7 +1000,7 @@
   "TG": {
    "name": "Thai  International",
    "first_seen": "2026-08-24",
-   "last_seen": "2026-11-18",
+   "last_seen": "2026-11-30",
    "sources": [
     "manual"
    ]
@@ -1004,7 +1008,7 @@
   "HX": {
    "name": "Hong Kong",
    "first_seen": "2026-08-24",
-   "last_seen": "2026-11-18",
+   "last_seen": "2026-11-30",
    "sources": [
     "manual"
    ]
@@ -1012,7 +1016,7 @@
   "MP": {
    "name": "Martinair",
    "first_seen": "2026-08-24",
-   "last_seen": "2026-11-06",
+   "last_seen": "2026-11-30",
    "sources": [
     "manual"
    ]
@@ -1020,7 +1024,7 @@
   "AK": {
    "name": "AirAsia",
    "first_seen": "2026-08-24",
-   "last_seen": "2026-11-18",
+   "last_seen": "2026-11-30",
    "sources": [
     "manual"
    ]
@@ -1076,7 +1080,7 @@
   "D7": {
    "name": "AirAsia X",
    "first_seen": "2026-08-24",
-   "last_seen": "2026-11-18",
+   "last_seen": "2026-11-30",
    "sources": [
     "manual"
    ]
@@ -1084,20 +1088,20 @@
   "OD": {
    "name": "Malindo Air",
    "first_seen": "2026-08-24",
-   "last_seen": "2026-11-18",
+   "last_seen": "2026-11-30",
    "sources": [
     "manual"
    ]
   },
   "VZ": {
-   "name": "Thai Vietjet Air",
+   "name": "Airtours International",
    "aka": [
     "泰越捷航空",
     "Thai Vietjet Air",
     "Airtours International"
    ],
    "first_seen": "2026-08-24",
-   "last_seen": "2026-11-18",
+   "last_seen": "2026-11-30",
    "sources": [
     "manual"
    ]
@@ -1105,7 +1109,7 @@
   "CP": {
    "name": "Compass",
    "first_seen": "2026-08-24",
-   "last_seen": "2026-11-06",
+   "last_seen": "2026-11-30",
    "sources": [
     "manual"
    ]
@@ -1137,7 +1141,7 @@
   "BT": {
    "name": "airBaltic",
    "first_seen": "2026-09-24",
-   "last_seen": "2026-11-18",
+   "last_seen": "2026-11-30",
    "sources": [
     "manual"
    ]
@@ -1145,7 +1149,7 @@
   "RO": {
    "name": "TAROM",
    "first_seen": "2026-09-24",
-   "last_seen": "2026-11-18",
+   "last_seen": "2026-11-30",
    "sources": [
     "manual"
    ]
@@ -1153,7 +1157,7 @@
   "KM": {
    "name": "KM Malta",
    "first_seen": "2026-09-24",
-   "last_seen": "2026-11-18",
+   "last_seen": "2026-11-30",
    "sources": [
     "manual"
    ]
@@ -1161,7 +1165,7 @@
   "AC": {
    "name": "Air Canada",
    "first_seen": "2026-09-24",
-   "last_seen": "2026-11-18",
+   "last_seen": "2026-11-30",
    "sources": [
     "manual"
    ]
@@ -1169,7 +1173,7 @@
   "B6": {
    "name": "JetBlue",
    "first_seen": "2026-09-24",
-   "last_seen": "2026-11-18",
+   "last_seen": "2026-11-30",
    "sources": [
     "manual"
    ]
@@ -1177,7 +1181,7 @@
   "AA": {
    "name": "American",
    "first_seen": "2026-09-24",
-   "last_seen": "2026-11-18",
+   "last_seen": "2026-11-30",
    "sources": [
     "manual"
    ]
@@ -1193,7 +1197,7 @@
   "LG": {
    "name": "Luxair",
    "first_seen": "2026-09-24",
-   "last_seen": "2026-11-18",
+   "last_seen": "2026-11-30",
    "sources": [
     "manual"
    ]
@@ -1201,7 +1205,7 @@
   "FI": {
    "name": "Icelandair",
    "first_seen": "2026-09-24",
-   "last_seen": "2026-11-18",
+   "last_seen": "2026-11-30",
    "sources": [
     "manual"
    ]
@@ -1241,7 +1245,7 @@
   "BRD": {
    "name": "BRD",
    "first_seen": "2026-09-24",
-   "last_seen": "2026-11-18",
+   "last_seen": "2026-11-30",
    "sources": [
     "manual"
    ]
@@ -1249,7 +1253,7 @@
   "QF": {
    "name": "Qantas",
    "first_seen": "2026-09-24",
-   "last_seen": "2026-11-18",
+   "last_seen": "2026-11-30",
    "sources": [
     "manual"
    ]
@@ -1277,7 +1281,7 @@
   "CY": {
    "name": "Cyprus",
    "first_seen": "2026-09-24",
-   "last_seen": "2026-11-18",
+   "last_seen": "2026-11-30",
    "sources": [
     "manual"
    ]
@@ -1285,7 +1289,7 @@
   "CYP": {
    "name": "CYP",
    "first_seen": "2026-09-24",
-   "last_seen": "2026-11-18",
+   "last_seen": "2026-11-30",
    "sources": [
     "manual"
    ]
@@ -1293,7 +1297,7 @@
   "JP": {
    "name": "Jettime",
    "first_seen": "2026-09-24",
-   "last_seen": "2026-09-24",
+   "last_seen": "2026-11-30",
    "sources": [
     "manual"
    ]
@@ -1301,7 +1305,7 @@
   "VA": {
    "name": "Virgin Australia",
    "first_seen": "2026-09-24",
-   "last_seen": "2026-11-18",
+   "last_seen": "2026-11-30",
    "sources": [
     "manual"
    ]
@@ -1309,7 +1313,7 @@
   "Z0": {
    "name": "Norse Atlantic UK",
    "first_seen": "2026-09-24",
-   "last_seen": "2026-11-18",
+   "last_seen": "2026-11-30",
    "sources": [
     "manual"
    ]
@@ -1329,7 +1333,7 @@
   "WN": {
    "name": "Southwest",
    "first_seen": "2026-09-24",
-   "last_seen": "2026-11-18",
+   "last_seen": "2026-11-30",
    "sources": [
     "manual"
    ]
@@ -1337,7 +1341,7 @@
   "AS": {
    "name": "Alaska",
    "first_seen": "2026-09-24",
-   "last_seen": "2026-11-18",
+   "last_seen": "2026-11-30",
    "sources": [
     "manual"
    ]
@@ -1345,15 +1349,18 @@
   "F9": {
    "name": "Frontier",
    "first_seen": "2026-09-24",
-   "last_seen": "2026-11-06",
+   "last_seen": "2026-11-30",
    "sources": [
     "manual"
    ]
   },
   "RC": {
-   "name": "Atlantic",
+   "name": "Atlantic Airways",
+   "aka": [
+    "Atlantic"
+   ],
    "first_seen": "2026-09-24",
-   "last_seen": "2026-10-25",
+   "last_seen": "2026-11-30",
    "sources": [
     "manual"
    ]
@@ -1461,7 +1468,7 @@
   "RH": {
    "name": "Hong Kong Air Cargo Carrier",
    "first_seen": "2026-09-24",
-   "last_seen": "2026-11-18",
+   "last_seen": "2026-11-30",
    "sources": [
     "manual"
    ]
@@ -1469,7 +1476,7 @@
   "CV": {
    "name": "Cargolux",
    "first_seen": "2026-09-24",
-   "last_seen": "2026-11-18",
+   "last_seen": "2026-11-30",
    "sources": [
     "manual"
    ]
@@ -1477,7 +1484,7 @@
   "JQ": {
    "name": "Jetstar",
    "first_seen": "2026-09-24",
-   "last_seen": "2026-11-18",
+   "last_seen": "2026-11-30",
    "sources": [
     "manual"
    ]
@@ -1517,7 +1524,7 @@
   "H4": {
    "name": "HiSky",
    "first_seen": "2026-09-24",
-   "last_seen": "2026-11-18",
+   "last_seen": "2026-11-30",
    "sources": [
     "manual"
    ]
@@ -1525,7 +1532,7 @@
   "ANIMAWINGS": {
    "name": "Animawings",
    "first_seen": "2026-09-24",
-   "last_seen": "2026-09-24",
+   "last_seen": "2026-11-30",
    "sources": [
     "manual"
    ]
@@ -1557,7 +1564,7 @@
   "P6": {
    "name": "Privilege Style",
    "first_seen": "2026-10-25",
-   "last_seen": "2026-10-25",
+   "last_seen": "2026-11-30",
    "sources": [
     "manual"
    ]
@@ -1581,7 +1588,7 @@
   "BR": {
    "name": "EVA Air",
    "first_seen": "2026-10-25",
-   "last_seen": "2026-11-06",
+   "last_seen": "2026-11-30",
    "sources": [
     "manual"
    ]
@@ -1597,7 +1604,7 @@
   "5C": {
    "name": "C.A.L. Cargo Airlines",
    "first_seen": "2026-10-25",
-   "last_seen": "2026-11-06",
+   "last_seen": "2026-11-30",
    "sources": [
     "manual"
    ]
@@ -1613,7 +1620,7 @@
   "A5": {
    "name": "HOP!",
    "first_seen": "2026-10-25",
-   "last_seen": "2026-11-18",
+   "last_seen": "2026-11-30",
    "sources": [
     "manual"
    ]
@@ -1621,7 +1628,7 @@
   "DI": {
    "name": "Marabu",
    "first_seen": "2026-10-25",
-   "last_seen": "2026-11-18",
+   "last_seen": "2026-11-30",
    "sources": [
     "manual"
    ]
@@ -1677,7 +1684,7 @@
   "1I": {
    "name": "NetJets Aviation",
    "first_seen": "2026-11-06",
-   "last_seen": "2026-11-06",
+   "last_seen": "2026-11-30",
    "sources": [
     "manual"
    ]
@@ -1685,7 +1692,7 @@
   "PD": {
    "name": "Porter",
    "first_seen": "2026-11-06",
-   "last_seen": "2026-11-06",
+   "last_seen": "2026-11-30",
    "sources": [
     "manual"
    ]
@@ -1717,7 +1724,7 @@
   "PAV": {
    "name": "PAV",
    "first_seen": "2026-11-06",
-   "last_seen": "2026-11-06",
+   "last_seen": "2026-11-30",
    "sources": [
     "manual"
    ]
@@ -1725,7 +1732,7 @@
   "KLJ": {
    "name": "Klasjet",
    "first_seen": "2026-11-06",
-   "last_seen": "2026-11-06",
+   "last_seen": "2026-11-30",
    "sources": [
     "manual"
    ]
@@ -1733,7 +1740,7 @@
   "TS": {
    "name": "Air Transat",
    "first_seen": "2026-11-06",
-   "last_seen": "2026-11-06",
+   "last_seen": "2026-11-30",
    "sources": [
     "manual"
    ]
@@ -1773,7 +1780,7 @@
   "ADZ": {
    "name": "ChukotAVIA",
    "first_seen": "2026-11-06",
-   "last_seen": "2026-11-06",
+   "last_seen": "2026-11-30",
    "sources": [
     "manual"
    ]
@@ -1789,10 +1796,11 @@
   "T7": {
    "name": "Twin Jet",
    "aka": [
-    "Twinjet"
+    "Twinjet",
+    "Twin Jet"
    ],
    "first_seen": "2026-11-18",
-   "last_seen": "2026-11-18",
+   "last_seen": "2026-11-30",
    "sources": [
     "manual"
    ]
@@ -1808,7 +1816,7 @@
   "GAC": {
    "name": "GlobalAir",
    "first_seen": "2026-11-18",
-   "last_seen": "2026-11-18",
+   "last_seen": "2026-11-30",
    "sources": [
     "manual"
    ]
@@ -1833,6 +1841,126 @@
    "name": "Phoenix Air Group",
    "first_seen": "2026-11-18",
    "last_seen": "2026-11-18",
+   "sources": [
+    "manual"
+   ]
+  },
+  "NGN": {
+   "name": "NGN",
+   "first_seen": "2026-11-30",
+   "last_seen": "2026-11-30",
+   "sources": [
+    "manual"
+   ]
+  },
+  "SKV": {
+   "name": "SKV",
+   "first_seen": "2026-11-30",
+   "last_seen": "2026-11-30",
+   "sources": [
+    "manual"
+   ]
+  },
+  "NE": {
+   "name": "Nesma",
+   "first_seen": "2026-11-30",
+   "last_seen": "2026-11-30",
+   "sources": [
+    "manual"
+   ]
+  },
+  "SAH": {
+   "name": "Smart Jet",
+   "first_seen": "2026-11-30",
+   "last_seen": "2026-11-30",
+   "sources": [
+    "manual"
+   ]
+  },
+  "FH": {
+   "name": "Freebird Airlines",
+   "first_seen": "2026-11-30",
+   "last_seen": "2026-11-30",
+   "sources": [
+    "manual"
+   ]
+  },
+  "DLY": {
+   "name": "DLY",
+   "first_seen": "2026-11-30",
+   "last_seen": "2026-11-30",
+   "sources": [
+    "manual"
+   ]
+  },
+  "BNI": {
+   "name": "BNI",
+   "first_seen": "2026-11-30",
+   "last_seen": "2026-11-30",
+   "sources": [
+    "manual"
+   ]
+  },
+  "KK": {
+   "name": "Atlasglobal",
+   "first_seen": "2026-11-30",
+   "last_seen": "2026-11-30",
+   "sources": [
+    "manual"
+   ]
+  },
+  "WET": {
+   "name": "WET",
+   "first_seen": "2026-11-30",
+   "last_seen": "2026-11-30",
+   "sources": [
+    "manual"
+   ]
+  },
+  "KQ": {
+   "name": "Kenya",
+   "first_seen": "2026-11-30",
+   "last_seen": "2026-11-30",
+   "sources": [
+    "manual"
+   ]
+  },
+  "LY": {
+   "name": "El Al",
+   "first_seen": "2026-11-30",
+   "last_seen": "2026-11-30",
+   "sources": [
+    "manual"
+   ]
+  },
+  "CHG": {
+   "name": "CHG",
+   "first_seen": "2026-11-30",
+   "last_seen": "2026-11-30",
+   "sources": [
+    "manual"
+   ]
+  },
+  "TN": {
+   "name": "Air Tahiti Nui",
+   "first_seen": "2026-11-30",
+   "last_seen": "2026-11-30",
+   "sources": [
+    "manual"
+   ]
+  },
+  "AXY": {
+   "name": "AIR X Charter",
+   "first_seen": "2026-11-30",
+   "last_seen": "2026-11-30",
+   "sources": [
+    "manual"
+   ]
+  },
+  "FSE": {
+   "name": "Alpine Flightservice",
+   "first_seen": "2026-11-30",
+   "last_seen": "2026-11-30",
    "sources": [
     "manual"
    ]

@@ -1,44 +1,8 @@
 {
- "EGSS": {
-  "gain": {
-   "new_pairs": 25,
-   "match_pairs": 9,
-   "simmable_pairs": 22,
-   "cargo_pairs": 2,
-   "connects": [
-    "BIKF",
-    "EDDF",
-    "EETN",
-    "EFHK",
-    "EGPH",
-    "EHAM",
-    "EKCH",
-    "ELLX",
-    "ENGM",
-    "ESSA",
-    "GCTS",
-    "LEBL",
-    "LEMG",
-    "LEPA",
-    "LEZL",
-    "LFBZ",
-    "LFLL",
-    "LGAV",
-    "LGIR",
-    "LIMC",
-    "LMML",
-    "LPMA",
-    "LPPR",
-    "LROP",
-    "LSGG"
-   ]
-  },
-  "prices": null
- },
  "LFPG": {
   "gain": {
    "new_pairs": 48,
-   "match_pairs": 7,
+   "match_pairs": 10,
    "simmable_pairs": 38,
    "cargo_pairs": 4,
    "connects": [
@@ -94,10 +58,46 @@
   },
   "prices": null
  },
+ "EGSS": {
+  "gain": {
+   "new_pairs": 25,
+   "match_pairs": 10,
+   "simmable_pairs": 22,
+   "cargo_pairs": 2,
+   "connects": [
+    "BIKF",
+    "EDDF",
+    "EETN",
+    "EFHK",
+    "EGPH",
+    "EHAM",
+    "EKCH",
+    "ELLX",
+    "ENGM",
+    "ESSA",
+    "GCTS",
+    "LEBL",
+    "LEMG",
+    "LEPA",
+    "LEZL",
+    "LFBZ",
+    "LFLL",
+    "LGAV",
+    "LGIR",
+    "LIMC",
+    "LMML",
+    "LPMA",
+    "LPPR",
+    "LROP",
+    "LSGG"
+   ]
+  },
+  "prices": null
+ },
  "EGKK": {
   "gain": {
    "new_pairs": 38,
-   "match_pairs": 3,
+   "match_pairs": 5,
    "simmable_pairs": 33,
    "cargo_pairs": 0,
    "connects": [
@@ -182,7 +182,7 @@
  },
  "EBLG": {
   "gain": {
-   "new_pairs": 11,
+   "new_pairs": 12,
    "match_pairs": 2,
    "simmable_pairs": 2,
    "cargo_pairs": 7,
@@ -190,6 +190,7 @@
     "BIKF",
     "EBBR",
     "EDDM",
+    "EHAM",
     "EKCH",
     "KJFK",
     "LEBL",
@@ -206,8 +207,8 @@
   "gain": {
    "new_pairs": 38,
    "match_pairs": 1,
-   "simmable_pairs": 29,
-   "cargo_pairs": 3,
+   "simmable_pairs": 32,
+   "cargo_pairs": 4,
    "connects": [
     "BIKF",
     "CYYZ",

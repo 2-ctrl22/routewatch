@@ -1083,5 +1083,71 @@
   "narrowbody_ok": true,
   "widebody_ok": true,
   "fetched": "2026-11-30"
+ },
+ "LMML": {
+  "icao": "LMML",
+  "iata": "MLA",
+  "name": "Luqa Malta",
+  "country": "Malta",
+  "tz": "Europe/Malta",
+  "elevation_ft": 300,
+  "runway_count": 5,
+  "longest_runway_ft": 11017,
+  "surfaces": [
+   "Unknown",
+   "Asphalt"
+  ],
+  "narrowbody_ok": true,
+  "widebody_ok": true,
+  "fetched": "2026-12-07"
+ },
+ "LFMN": {
+  "icao": "LFMN",
+  "iata": "NCE",
+  "name": "Nice -Côte d'Azur",
+  "country": "France",
+  "tz": "Europe/Paris",
+  "elevation_ft": 12,
+  "runway_count": 4,
+  "longest_runway_ft": 9724,
+  "surfaces": [
+   "Asphalt"
+  ],
+  "narrowbody_ok": true,
+  "widebody_ok": true,
+  "fetched": "2026-12-07"
+ },
+ "GCTS": {
+  "icao": "GCTS",
+  "iata": "TFS",
+  "name": "Tenerife Island Tenerife South",
+  "country": "Spain",
+  "tz": "Atlantic/Canary",
+  "elevation_ft": 209,
+  "runway_count": 4,
+  "longest_runway_ft": 10499,
+  "surfaces": [
+   "Asphalt",
+   "Unknown"
+  ],
+  "narrowbody_ok": true,
+  "widebody_ok": true,
+  "fetched": "2026-12-07"
+ },
+ "EKBI": {
+  "icao": "EKBI",
+  "iata": "BLL",
+  "name": "Billund",
+  "country": "Denmark",
+  "tz": "Europe/Copenhagen",
+  "elevation_ft": 247,
+  "runway_count": 2,
+  "longest_runway_ft": 9170,
+  "surfaces": [
+   "Asphalt"
+  ],
+  "narrowbody_ok": true,
+  "widebody_ok": true,
+  "fetched": "2026-12-07"
  }
 }
