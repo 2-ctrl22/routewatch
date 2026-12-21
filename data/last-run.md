@@ -1,58 +1,58 @@
-## RouteWatch 2026-12-07T16:47
+## RouteWatch 2026-12-21T12:48
 
 - season **W26/27** (2026-10-25 through 2027-03-28)
-- pairs with a connection: **647** of 1891
-- with MATCH: **159** &middot; simmable: **502**
-- registrations known: **4529**
-- airlines named: **235** (15 new, 14 renamed)
-- new changes: **13147**
+- pairs with a connection: **626** of 1891
+- with MATCH: **161** &middot; simmable: **492**
+- registrations known: **4773**
+- airlines named: **244** (9 new, 20 renamed)
+- new changes: **12248**
 
 ### Buy advice by network gain
 
-- **LFPG Paris Charles de Gaulle** (cargo): +48 pairs, +10 with MATCH
-- **EGSS London Stansted** (cargo): +25 pairs, +10 with MATCH
-- **EGKK London Gatwick** (pax): +38 pairs, +5 with MATCH
-- **EDDP Leipzig/Halle** (cargo): +26 pairs, +2 with MATCH
+- **EGSS London Stansted** (cargo): +27 pairs, +13 with MATCH
+- **EGKK London Gatwick** (pax): +36 pairs, +10 with MATCH
+- **LFPG Paris Charles de Gaulle** (cargo): +46 pairs, +7 with MATCH
 - **EBLG Liege** (cargo): +12 pairs, +2 with MATCH
-- **LEMD Madrid Barajas** (pax): +38 pairs, +1 with MATCH
+- **LEMD Madrid Barajas** (pax): +37 pairs, +1 with MATCH
+- **EDDP Leipzig/Halle** (cargo): +23 pairs, +1 with MATCH
 
-- `AIRLINE_RENAMED`  3V  - {"from":"ASL  Belgium","to":"ASL Airlines Belgium"}
-- `AIRLINE_RENAMED`  T7  - {"from":"Twin Jet","to":"Twinjet"}
-- `AIRLINE_RENAMED`  4Y  - {"from":"Eurowings Discover","to":"Flight Alaska"}
-- `AIRLINE_RENAMED`  LO  - {"from":"LOT - Polish","to":"LOT - Polish Airlines"}
-- `AIRLINE_RENAMED`  LO  - {"from":"LOT - Polish Airlines","to":"LOT - Polish"}
-- `AIRLINE_RENAMED`  QR  - {"from":"Qatar","to":"Qatar Airways"}
-- `AIRLINE_RENAMED`  RC  - {"from":"Atlantic","to":"Atlantic Airways"}
-- `AIRLINE_RENAMED`  QR  - {"from":"Qatar Airways","to":"Qatar"}
-- `AIRLINE_RENAMED`  4Y  - {"from":"Flight Alaska","to":"Eurowings Discover"}
-- `AIRLINE_RENAMED`  VL  - {"from":"Lufthansa City","to":"Lufthansa City Airlines"}
-- `AIRLINE_RENAMED`  VL  - {"from":"Lufthansa City Airlines","to":"Lufthansa City"}
-- `AIRLINE_RENAMED`  T7  - {"from":"Twinjet","to":"Twin Jet"}
+- `AIRLINE_RENAMED`  SN  - {"from":"Brussels","to":"Brussels Airlines"}
+- `AIRLINE_RENAMED`  SN  - {"from":"Brussels Airlines","to":"Brussels"}
+- `AIRLINE_RENAMED`  4Y  - {"from":"Eurowings Discover","to":"OCN"}
+- `AIRLINE_RENAMED`  AZ  - {"from":"ITA","to":"ITA Airways"}
+- `AIRLINE_RENAMED`  AZ  - {"from":"ITA Airways","to":"ITA"}
+- `AIRLINE_RENAMED`  SN  - {"from":"Brussels","to":"Brussels Airlines"}
+- `AIRLINE_RENAMED`  SN  - {"from":"Brussels Airlines","to":"Brussels"}
+- `AIRLINE_RENAMED`  WN  - {"from":"Southwest","to":"Southwest Airlines"}
+- `AIRLINE_RENAMED`  WN  - {"from":"Southwest Airlines","to":"Southwest"}
+- `AIRLINE_RENAMED`  RC  - {"from":"Atlantic Airways","to":"Atlantic"}
+- `AIRLINE_RENAMED`  4Y  - {"from":"OCN","to":"Eurowings Discover"}
+- `AIRLINE_RENAMED`  TK  - {"from":"Turkish","to":"Turkish Airlines"}
+- `AIRLINE_RENAMED`  3S  - {"from":"3S","to":"AeroLogic"}
+- `AIRLINE_RENAMED`  8K  - {"from":"K-Mile Air","to":"8K"}
 - `AIRLINE_RENAMED`  3S  - {"from":"AeroLogic","to":"3S"}
-- `AIRLINE_RENAMED`  VZ  - {"from":"Thai Vietjet Air","to":"Airtours International"}
-- `ROUTE_NEW` EHAM-LPMA HV HV6635 - {"nm":1503,"types":["AIRBUS A321 NEO"],"status":"NO-MATCH","candidate":false}
-- `TYPE_NEW` EHAM-LEBL HV HV5131 - {"added":["BOEING 737"],"previously":["B738","AIRBUS A321 NEO"]}
-- `DOW_PATTERN_CHANGE` EHAM-LEBL HV HV5131 - {"from":[3,4,5],"to":[4,5,3,1]}
-- `TYPE_NEW` EHAM-LIRF KL KL1601 - {"added":["BOEING 737"],"previously":["AIRBUS A321 NEO"]}
-- `TYPE_NEW` EGSS-EHAM U2 U27839 - {"added":["AIRBUS A320 NEO"],"previously":["A319","AIRBUS A321 (SHARKLETS)"]}
-- `DOW_PATTERN_CHANGE` EGPH-EHAM U2 U27835 - {"from":[3,5],"to":[5,3,1]}
-- `TYPE_NEW` EGKK-EHAM U2 U28672 - {"added":["AIRBUS A321-200 (SHARKLETS)"],"previously":["A319","AIRBUS A320 NEO","AIRBUS A320 (SHARKLETS)"]}
-- `DOW_PATTERN_CHANGE` EGLL-EHAM BA BA449 - {"from":[0,3,5],"to":[0,5,3,1]}
-- `DOW_PATTERN_CHANGE` EHAM-EPWA LO LO270 - {"from":[0,4,5],"to":[4,0,5,1]}
-- `ROUTE_NEW` EHAM-WSSS SQ SQ7371 - {"nm":5677,"types":["BOEING 747"],"status":"NO-MATCH","candidate":false}
-- `DOW_PATTERN_CHANGE` EHAM-LMML U2 U27903 - {"from":[0,5],"to":[0,5,1]}
-- `TYPE_NEW` EHAM-LEIB HV HV5675 - {"added":["AIRBUS A321 NEO"],"previously":["BOEING 737"]}
-- `TYPE_MIX_SHIFT` EHAM-LEIB HV HV5675 - {"type":"BOEING 737","share_from":1,"share_to":0.5}
-- `DOW_PATTERN_CHANGE` EHAM-LEIB HV HV5675 - {"from":[0],"to":[0,1]}
-- `ROUTE_NEW` EHAM-GCTS U2 U27883 - {"nm":1741,"types":["AIRBUS A320 (SHARKLETS)"],"status":"NO-MATCH","candidate":false}
-- `DOW_PATTERN_CHANGE` EHAM-LFPG KL KL1403 - {"from":[0,3,4,5],"to":[4,5,0,3,1]}
-- `DOW_PATTERN_CHANGE` EHAM-LSGG U2 U27865 - {"from":[5],"to":[5,1]}
-- `DOW_PATTERN_CHANGE` EHAM-GCTS HV HV6673 - {"from":[3,5],"to":[5,3,1]}
-- `ROUTE_NEW` EGBB-EHAM U2 U27845 - {"nm":239,"types":["A320"],"status":"MATCH","candidate":false}
-- `TYPE_NEW` EGBB-EHAM KL KL1041 - {"added":["EMBRAER 190"],"previously":["BOEING 737","E195","B738"]}
-- `MATCH_CHANGED` EHAM-EKBI KL KL1291 - {"from":"NO-MATCH","to":"MATCH+NO-MATCH","types":["E175","EMBRAER 190","B738"]}
-- `SIMMABLE_CHANGED` EHAM-EKBI KL KL1291 - {"from":false,"to":true,"nm":258}
-- `TYPE_NEW` EHAM-EKBI KL KL1291 - {"added":["B738"],"previously":["E175","EMBRAER 190"]}
-- `DOW_PATTERN_CHANGE` EHAM-EKBI KL KL1291 - {"from":[3,4,5],"to":[4,5,3,1]}
-- `DOW_PATTERN_CHANGE` EHAM-ESSA KL KL1217 - {"from":[0,3,4,5],"to":[4,0,5,3,1]}
-- `DOW_PATTERN_CHANGE` EHAM-KJFK DL DL47 - {"from":[0,3,4,5],"to":[4,0,5,3,1]}
+- `AIRLINE_RENAMED`  3V  - {"from":"ASL Airlines Belgium","to":"ASL  Belgium"}
+- `AIRLINE_RENAMED`  3S  - {"from":"3S","to":"AeroLogic"}
+- `AIRLINE_RENAMED`  TG  - {"from":"Thai  International","to":"Thai Airways International"}
+- `AIRLINE_RENAMED`  TG  - {"from":"Thai Airways International","to":"Thai  International"}
+- `AIRLINE_RENAMED`  VZ  - {"from":"Airtours International","to":"Thai Vietjet Air"}
+- `DOW_PATTERN_CHANGE` EHAM-LEMG HV HV6119 - {"from":[0],"to":[0,6]}
+- `DOW_PATTERN_CHANGE` EHAM-LEZL HV HV6729 - {"from":[1,5],"to":[5,1,6]}
+- `DOW_PATTERN_CHANGE` EHAM-LEBL HV HV5131 - {"from":[1,3,4,5],"to":[4,5,3,1,6]}
+- `DOW_PATTERN_CHANGE` EBBR-EHAM KL KL1701 - {"from":[1,3,4,5],"to":[4,1,5,3,6]}
+- `DOW_PATTERN_CHANGE` EHAM-LGAV HV HV6867 - {"from":[1,4],"to":[4,1,6]}
+- `DOW_PATTERN_CHANGE` EHAM-LSGG KL KL1929 - {"from":[0,1,3,4,5],"to":[4,5,1,0,3,6]}
+- `DOW_PATTERN_CHANGE` EHAM-ENGM KL KL1197 - {"from":[1,3,4,5],"to":[4,5,1,3,6]}
+- `DOW_PATTERN_CHANGE` EHAM-LSZH LX LX737 - {"from":[0,1,3,4,5],"to":[4,5,1,0,3,6]}
+- `TYPE_NEW` EGBB-EHAM U2 U27849 - {"added":["AIRBUS A321 (SHARKLETS)"],"previously":["AIRBUS A321-200 (SHARKLETS)","AIRBUS A320 NEO"]}
+- `DOW_PATTERN_CHANGE` EGBB-EHAM U2 U27849 - {"from":[1,5],"to":[5,1,6]}
+- `DOW_PATTERN_CHANGE` EDDL-EHAM KL KL1797 - {"from":[0,3,4,5],"to":[4,0,5,3,6]}
+- `DOW_PATTERN_CHANGE` EHAM-LIRF KL KL1601 - {"from":[0,1,3,4,5],"to":[4,5,1,0,3,6]}
+- `DOW_PATTERN_CHANGE` EHAM-LEBL VY VY1051 - {"from":[0,3,5],"to":[0,5,3,6]}
+- `ROUTE_NEW` EHAM-LSGG U2 U27869 - {"nm":368,"types":["AIRBUS A320 NEO"],"status":"NO-MATCH","candidate":false}
+- `ROUTE_NEW` EHAM-LOWI HV HV6609 - {"nm":396,"types":["B738"],"status":"MATCH","candidate":false}
+- `MATCH_CHANGED` EHAM-EPWA LO LO270 - {"from":"NEAR-MATCH+NO-MATCH","to":"MATCH+NEAR-MATCH+NO-MATCH","types":["B38M","E175","E195","B738"]}
+- `TYPE_NEW` EHAM-EPWA LO LO270 - {"added":["B738"],"previously":["B38M","E175","E195"]}
+- `DOW_PATTERN_CHANGE` EHAM-EPWA LO LO270 - {"from":[0,1,4,5],"to":[4,0,5,1,6]}
+- `DOW_PATTERN_CHANGE` EHAM-LFPG KL KL1401 - {"from":[1,3,4,5],"to":[4,1,5,3,6]}
+- `DOW_PATTERN_CHANGE` EHAM-LEMD IB IB740 - {"from":[0,1,3,4,5],"to":[4,5,1,0,3,6]}

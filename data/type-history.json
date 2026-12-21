@@ -2776,5 +2776,849 @@
    "fetched": "2026-11-30"
   }
  },
- "AZ203": {}
+ "AZ203": {},
+ "AZ572": {
+  "2026-12-14_2026-12-20": {
+   "pair": "LIRF-LSZH",
+   "prio": 0,
+   "legs": 7,
+   "per_day": {
+    "2026-12-14": {
+     "type": "Airbus A220-300",
+     "reg": "EI-HHK"
+    },
+    "2026-12-15": {
+     "type": "Airbus A220-300",
+     "reg": "EI-HHK"
+    },
+    "2026-12-16": {
+     "type": "Airbus A220-300",
+     "reg": "EI-HHJ"
+    },
+    "2026-12-17": {
+     "type": "Airbus A220-300",
+     "reg": "EI-HHI"
+    },
+    "2026-12-18": {
+     "type": "Airbus A320",
+     "reg": "EI-EID"
+    },
+    "2026-12-19": {
+     "type": "Airbus A220-300",
+     "reg": "EI-HHK"
+    },
+    "2026-12-20": {
+     "type": "Airbus A320",
+     "reg": "EI-EIE"
+    }
+   },
+   "type_count": {
+    "Airbus A220-300": 5,
+    "Airbus A320": 2
+   },
+   "mixed_fleet": true,
+   "fetched": "2026-12-21"
+  }
+ },
+ "AZ576": {
+  "2026-12-14_2026-12-20": {
+   "pair": "LIRF-LSGG",
+   "prio": 0,
+   "legs": 6,
+   "per_day": {
+    "2026-12-14": {
+     "type": "Airbus A320",
+     "reg": "EI-EIB"
+    },
+    "2026-12-16": {
+     "type": "Airbus A321 NEO",
+     "reg": "EI-HXG"
+    },
+    "2026-12-17": {
+     "type": "Airbus A320",
+     "reg": "EI-DTM"
+    },
+    "2026-12-18": {
+     "type": "Airbus A320 NEO",
+     "reg": "EI-INB"
+    },
+    "2026-12-19": {
+     "type": "Airbus A320 NEO",
+     "reg": "EI-IND"
+    },
+    "2026-12-20": {
+     "type": "Airbus A320 NEO",
+     "reg": "EI-INB"
+    }
+   },
+   "type_count": {
+    "Airbus A320": 2,
+    "Airbus A321 NEO": 1,
+    "Airbus A320 NEO": 3
+   },
+   "mixed_fleet": true,
+   "fetched": "2026-12-21"
+  }
+ },
+ "AZ58": {
+  "2026-12-14_2026-12-20": {
+   "pair": "LEMD-LIRF",
+   "prio": 0,
+   "legs": 6,
+   "per_day": {
+    "2026-12-15": {
+     "type": "Airbus A320 NEO",
+     "reg": "EI-INE"
+    },
+    "2026-12-17": {
+     "type": "Airbus A321 NEO",
+     "reg": "EI-HXI"
+    },
+    "2026-12-18": {
+     "type": "Airbus A321 NEO",
+     "reg": "EI-HXF"
+    },
+    "2026-12-19": {
+     "type": "Airbus A321 NEO",
+     "reg": "EI-HXG"
+    },
+    "2026-12-20": {
+     "type": "Airbus A320",
+     "reg": "EI-DTN"
+    }
+   },
+   "type_count": {
+    "Airbus A320": 2,
+    "Airbus A320 NEO": 1,
+    "Airbus A321 NEO": 3
+   },
+   "mixed_fleet": true,
+   "fetched": "2026-12-21"
+  }
+ },
+ "AZ717": {
+  "2026-12-14_2026-12-20": {
+   "pair": "LGAV-LIRF",
+   "prio": 0,
+   "legs": 6,
+   "per_day": {
+    "2026-12-14": {
+     "type": "Airbus A320 NEO",
+     "reg": null
+    },
+    "2026-12-16": {
+     "type": "Airbus A319",
+     "reg": "EI-IMW"
+    },
+    "2026-12-17": {
+     "type": "Airbus A320",
+     "reg": "EI-DSW"
+    },
+    "2026-12-18": {
+     "type": "Airbus A320 NEO",
+     "reg": "EI-HOA"
+    },
+    "2026-12-19": {
+     "type": "Airbus A320 NEO",
+     "reg": "EI-INC"
+    },
+    "2026-12-20": {
+     "type": "Airbus A320 NEO",
+     "reg": "EI-HOE"
+    }
+   },
+   "type_count": {
+    "Airbus A320 NEO": 4,
+    "Airbus A319": 1,
+    "Airbus A320": 1
+   },
+   "mixed_fleet": true,
+   "fetched": "2026-12-21"
+  }
+ },
+ "AZ720": {
+  "2026-12-14_2026-12-20": {
+   "pair": "LGAV-LIRF",
+   "prio": 0,
+   "legs": 6,
+   "per_day": {
+    "2026-12-14": {
+     "type": "Airbus A320 NEO",
+     "reg": "EI-HOD"
+    },
+    "2026-12-15": {
+     "type": "Airbus A320 NEO",
+     "reg": "EI-IND"
+    },
+    "2026-12-16": {
+     "type": "Airbus A321 NEO",
+     "reg": "EI-HXF"
+    },
+    "2026-12-17": {
+     "type": "Airbus A220-300",
+     "reg": "EI-HHR"
+    },
+    "2026-12-19": {
+     "type": "Airbus A320 NEO",
+     "reg": "EI-HOJ"
+    },
+    "2026-12-20": {
+     "type": "Airbus A220-300",
+     "reg": "EI-TED"
+    }
+   },
+   "type_count": {
+    "Airbus A320 NEO": 3,
+    "Airbus A321 NEO": 1,
+    "Airbus A220-300": 2
+   },
+   "mixed_fleet": true,
+   "fetched": "2026-12-21"
+  }
+ },
+ "AZ74": {
+  "2026-12-14_2026-12-20": {
+   "pair": "LEBL-LIRF",
+   "prio": 0,
+   "legs": 7,
+   "per_day": {
+    "2026-12-14": {
+     "type": "Airbus A220-300",
+     "reg": "EI-TEC"
+    },
+    "2026-12-15": {
+     "type": "Airbus A320 NEO",
+     "reg": "EI-INC"
+    },
+    "2026-12-16": {
+     "type": "Airbus A220-300",
+     "reg": "EI-HOD"
+    },
+    "2026-12-17": {
+     "type": "Airbus A220-300",
+     "reg": "EI-HHV"
+    },
+    "2026-12-18": {
+     "type": "Airbus A220-100",
+     "reg": "EI-MVB"
+    },
+    "2026-12-19": {
+     "type": "Airbus A320",
+     "reg": "EI-EIB"
+    },
+    "2026-12-20": {
+     "type": "Airbus A320 NEO",
+     "reg": "EI-HOH"
+    }
+   },
+   "type_count": {
+    "Airbus A220-300": 3,
+    "Airbus A320 NEO": 2,
+    "Airbus A220-100": 1,
+    "Airbus A320": 1
+   },
+   "mixed_fleet": true,
+   "fetched": "2026-12-21"
+  }
+ },
+ "AZ75": {
+  "2026-12-14_2026-12-20": {
+   "pair": "LEBL-LIRF",
+   "prio": 0,
+   "legs": 6,
+   "per_day": {
+    "2026-12-15": {
+     "type": "Airbus A320",
+     "reg": "EI-DTB"
+    },
+    "2026-12-16": {
+     "type": "Airbus A320",
+     "reg": "EI-DSW"
+    },
+    "2026-12-17": {
+     "type": "Airbus A320",
+     "reg": "EI-DTM"
+    },
+    "2026-12-18": {
+     "type": "Airbus A320",
+     "reg": "EI-DSW"
+    },
+    "2026-12-19": {
+     "type": "Airbus A320",
+     "reg": "EI-EIA"
+    },
+    "2026-12-20": {
+     "type": "Airbus A320",
+     "reg": "EI-DSU"
+    }
+   },
+   "type_count": {
+    "Airbus A320": 6
+   },
+   "mixed_fleet": false,
+   "fetched": "2026-12-21"
+  }
+ },
+ "BA302": {
+  "2026-12-14_2026-12-20": {
+   "pair": "EGLL-LFPG",
+   "prio": 0,
+   "legs": 6,
+   "per_day": {
+    "2026-12-14": {
+     "type": "Airbus A320",
+     "reg": "G-EUUF"
+    },
+    "2026-12-16": {
+     "type": "Airbus A320",
+     "reg": "G-EUUS"
+    },
+    "2026-12-17": {
+     "type": "Airbus A321",
+     "reg": "G-NEOX"
+    },
+    "2026-12-18": {
+     "type": "Airbus A319",
+     "reg": "G-DBCA"
+    },
+    "2026-12-19": {
+     "type": "Airbus A320",
+     "reg": "G-EUYM"
+    },
+    "2026-12-20": {
+     "type": "Airbus A320",
+     "reg": "G-EUUG"
+    }
+   },
+   "type_count": {
+    "Airbus A320": 4,
+    "Airbus A321": 1,
+    "Airbus A319": 1
+   },
+   "mixed_fleet": true,
+   "fetched": "2026-12-21"
+  }
+ },
+ "BA458": {
+  "2026-12-14_2026-12-20": {
+   "pair": "EGLL-LEMD",
+   "prio": 0,
+   "legs": 7,
+   "per_day": {
+    "2026-12-14": {
+     "type": "Airbus A321 NEO",
+     "reg": "G-TNEH"
+    },
+    "2026-12-15": {
+     "type": "Airbus A321 NEO",
+     "reg": "G-TNEK"
+    },
+    "2026-12-16": {
+     "type": "Airbus A321",
+     "reg": "G-NEOX"
+    },
+    "2026-12-17": {
+     "type": "Airbus A321 NEO",
+     "reg": null
+    },
+    "2026-12-18": {
+     "type": "Airbus A320 NEO",
+     "reg": "G-TTNA"
+    },
+    "2026-12-19": {
+     "type": "Airbus A321 NEO",
+     "reg": "G-NEOW"
+    },
+    "2026-12-20": {
+     "type": "Airbus A320",
+     "reg": "G-EUYE"
+    }
+   },
+   "type_count": {
+    "Airbus A321 NEO": 4,
+    "Airbus A321": 1,
+    "Airbus A320 NEO": 1,
+    "Airbus A320": 1
+   },
+   "mixed_fleet": true,
+   "fetched": "2026-12-21"
+  }
+ },
+ "BA563": {
+  "2026-12-14_2026-12-20": {
+   "pair": "EGLL-LIRF",
+   "prio": 0,
+   "legs": 7,
+   "per_day": {
+    "2026-12-14": {
+     "type": "Airbus A319",
+     "reg": "G-DBCD"
+    },
+    "2026-12-15": {
+     "type": "Airbus A319",
+     "reg": "G-EUPG"
+    },
+    "2026-12-16": {
+     "type": "Airbus A320",
+     "reg": "G-TNEE"
+    },
+    "2026-12-17": {
+     "type": "Airbus A320",
+     "reg": "G-EUUJ"
+    },
+    "2026-12-18": {
+     "type": "Airbus A320 (Sharklets)",
+     "reg": "G-EUYS"
+    },
+    "2026-12-19": {
+     "type": "Airbus A319",
+     "reg": "G-EUPP"
+    },
+    "2026-12-20": {
+     "type": "Airbus A320 NEO",
+     "reg": "G-TTNM"
+    }
+   },
+   "type_count": {
+    "Airbus A319": 3,
+    "Airbus A320": 2,
+    "Airbus A320 (Sharklets)": 1,
+    "Airbus A320 NEO": 1
+   },
+   "mixed_fleet": true,
+   "fetched": "2026-12-21"
+  }
+ },
+ "BA812": {
+  "2026-12-14_2026-12-20": {
+   "pair": "EGLL-EKCH",
+   "prio": 0,
+   "legs": 7,
+   "per_day": {
+    "2026-12-14": {
+     "type": "Airbus A320",
+     "reg": "G-EUUG"
+    },
+    "2026-12-15": {
+     "type": "Airbus A321 NEO",
+     "reg": "G-TNEA"
+    },
+    "2026-12-16": {
+     "type": "Airbus A320 NEO",
+     "reg": "G-TTSK"
+    },
+    "2026-12-17": {
+     "type": "Airbus A320 NEO",
+     "reg": "G-TTSH"
+    },
+    "2026-12-18": {
+     "type": "Airbus A320",
+     "reg": "G-EUYN"
+    },
+    "2026-12-19": {
+     "type": "Airbus A320",
+     "reg": "G-EUUF"
+    },
+    "2026-12-20": {
+     "type": "Airbus A320 NEO",
+     "reg": "G-TTSH"
+    }
+   },
+   "type_count": {
+    "Airbus A320": 3,
+    "Airbus A321 NEO": 1,
+    "Airbus A320 NEO": 3
+   },
+   "mixed_fleet": true,
+   "fetched": "2026-12-21"
+  }
+ },
+ "BA911": {
+  "2026-12-14_2026-12-20": {
+   "pair": "EDDF-EGLL",
+   "prio": 0,
+   "legs": 7,
+   "per_day": {
+    "2026-12-14": {
+     "type": "Airbus A320 NEO",
+     "reg": "G-TTNR"
+    },
+    "2026-12-15": {
+     "type": "Airbus A319",
+     "reg": "G-EUPO"
+    },
+    "2026-12-16": {
+     "type": "Airbus A319",
+     "reg": "G-EUPZ"
+    },
+    "2026-12-17": {
+     "type": "Airbus A320 (Sharklets)",
+     "reg": "G-TTNA"
+    },
+    "2026-12-18": {
+     "type": "Airbus A319",
+     "reg": "G-EUPJ"
+    },
+    "2026-12-19": {
+     "type": "Airbus A319",
+     "reg": "G-EUPJ"
+    },
+    "2026-12-20": {
+     "type": "Airbus A319",
+     "reg": "G-EUPG"
+    }
+   },
+   "type_count": {
+    "Airbus A320 NEO": 1,
+    "Airbus A319": 5,
+    "Airbus A320 (Sharklets)": 1
+   },
+   "mixed_fleet": true,
+   "fetched": "2026-12-21"
+  }
+ },
+ "DY1302": {
+  "2026-12-14_2026-12-20": {
+   "pair": "EGKK-ENGM",
+   "prio": 0,
+   "legs": 7,
+   "per_day": {
+    "2026-12-14": {
+     "type": "Boeing 737",
+     "reg": "SE-RTU"
+    },
+    "2026-12-15": {
+     "type": "Boeing 737-800",
+     "reg": "LN-NGK"
+    },
+    "2026-12-16": {
+     "type": "Boeing 737 MAX 8",
+     "reg": "LN-FGJ"
+    },
+    "2026-12-17": {
+     "type": "Boeing 737 MAX 8",
+     "reg": "SE-NAG"
+    },
+    "2026-12-18": {
+     "type": "Boeing 737-800",
+     "reg": "SE-NAJ"
+    },
+    "2026-12-19": {
+     "type": "Boeing 737-800",
+     "reg": "LN-NIB"
+    },
+    "2026-12-20": {
+     "type": "Boeing 737-800",
+     "reg": "LN-NHA"
+    }
+   },
+   "type_count": {
+    "Boeing 737": 1,
+    "Boeing 737-800": 4,
+    "Boeing 737 MAX 8": 2
+   },
+   "mixed_fleet": true,
+   "fetched": "2026-12-21"
+  }
+ },
+ "DY1303": {
+  "2026-12-14_2026-12-20": {
+   "pair": "EGKK-ENGM",
+   "prio": 0,
+   "legs": 7,
+   "per_day": {
+    "2026-12-14": {
+     "type": "Boeing 737 MAX 8",
+     "reg": "SE-RTU"
+    },
+    "2026-12-15": {
+     "type": "Boeing 737",
+     "reg": "LN-NGK"
+    },
+    "2026-12-16": {
+     "type": "Boeing 737 MAX 8",
+     "reg": "LN-FGJ"
+    },
+    "2026-12-17": {
+     "type": "Boeing 737 MAX 8",
+     "reg": "SE-NAG"
+    },
+    "2026-12-18": {
+     "type": "Boeing 737-800",
+     "reg": "SE-NAJ"
+    },
+    "2026-12-19": {
+     "type": "Boeing 737-800",
+     "reg": "LN-NIB"
+    },
+    "2026-12-20": {
+     "type": "Boeing 737-800",
+     "reg": "LN-NHA"
+    }
+   },
+   "type_count": {
+    "Boeing 737 MAX 8": 3,
+    "Boeing 737": 1,
+    "Boeing 737-800": 3
+   },
+   "mixed_fleet": true,
+   "fetched": "2026-12-21"
+  }
+ },
+ "DY1800": {
+  "2026-12-14_2026-12-20": {
+   "pair": "ENGM-LEMG",
+   "prio": 0,
+   "legs": 6,
+   "per_day": {
+    "2026-12-14": {
+     "type": "Boeing 737 MAX 8",
+     "reg": "SE-NAD"
+    },
+    "2026-12-15": {
+     "type": "Boeing 737 MAX 8",
+     "reg": "SE-NAD"
+    },
+    "2026-12-16": {
+     "type": "Boeing 737-800",
+     "reg": "LN-NOD"
+    },
+    "2026-12-18": {
+     "type": "Boeing 737-800",
+     "reg": "LN-NGK"
+    },
+    "2026-12-19": {
+     "type": "Boeing 737-800",
+     "reg": "LN-DYR"
+    },
+    "2026-12-20": {
+     "type": "Boeing 737 MAX 8",
+     "reg": "SE-NAG"
+    }
+   },
+   "type_count": {
+    "Boeing 737 MAX 8": 3,
+    "Boeing 737-800": 3
+   },
+   "mixed_fleet": true,
+   "fetched": "2026-12-21"
+  }
+ },
+ "DY4455": {
+  "2026-12-14_2026-12-20": {
+   "pair": "EGKK-ESSA",
+   "prio": 0,
+   "legs": 7,
+   "per_day": {
+    "2026-12-14": {
+     "type": "Boeing 737",
+     "reg": "SE-RTB"
+    },
+    "2026-12-15": {
+     "type": "Boeing 737-800",
+     "reg": "SE-RXC"
+    },
+    "2026-12-16": {
+     "type": "Boeing 737-800",
+     "reg": "SE-RXB"
+    },
+    "2026-12-17": {
+     "type": "Boeing 737 MAX 8",
+     "reg": "SE-RTD"
+    },
+    "2026-12-18": {
+     "type": "Boeing 737-800",
+     "reg": "SE-RXB"
+    },
+    "2026-12-19": {
+     "type": "Boeing 737 MAX 8",
+     "reg": "SE-RTJ"
+    },
+    "2026-12-20": {
+     "type": "Boeing 737-800",
+     "reg": "SE-RXC"
+    }
+   },
+   "type_count": {
+    "Boeing 737": 1,
+    "Boeing 737-800": 4,
+    "Boeing 737 MAX 8": 2
+   },
+   "mixed_fleet": true,
+   "fetched": "2026-12-21"
+  }
+ },
+ "GQ211": {
+  "2026-12-14_2026-12-20": {
+   "pair": "LGAV-LGIR",
+   "prio": 0,
+   "legs": 7,
+   "per_day": {
+    "2026-12-14": {
+     "type": "Airbus A321",
+     "reg": "SX-GRA"
+    },
+    "2026-12-15": {
+     "type": "Airbus A321",
+     "reg": "SX-GRB"
+    },
+    "2026-12-16": {
+     "type": "Airbus A321",
+     "reg": "SX-GRA"
+    },
+    "2026-12-17": {
+     "type": "Airbus A321",
+     "reg": "SX-GRB"
+    },
+    "2026-12-18": {
+     "type": "Airbus A320",
+     "reg": "SX-GRA"
+    },
+    "2026-12-19": {
+     "type": "Airbus A321",
+     "reg": "SX-GRB"
+    },
+    "2026-12-20": {
+     "type": "Airbus A321",
+     "reg": "SX-GRA"
+    }
+   },
+   "type_count": {
+    "Airbus A321": 6,
+    "Airbus A320": 1
+   },
+   "mixed_fleet": true,
+   "fetched": "2026-12-21"
+  }
+ },
+ "GQ700": {
+  "2026-12-14_2026-12-20": {
+   "pair": "EGKK-LGAV",
+   "prio": 0,
+   "legs": 7,
+   "per_day": {
+    "2026-12-14": {
+     "type": "Airbus A321",
+     "reg": "SX-GRA"
+    },
+    "2026-12-15": {
+     "type": "Airbus A321",
+     "reg": "SX-GRB"
+    },
+    "2026-12-16": {
+     "type": "Airbus A321",
+     "reg": "SX-GRA"
+    },
+    "2026-12-17": {
+     "type": "Airbus A321",
+     "reg": "SX-GRB"
+    },
+    "2026-12-18": {
+     "type": "Airbus A321",
+     "reg": "SX-GRA"
+    },
+    "2026-12-19": {
+     "type": "Airbus A321",
+     "reg": "SX-GRB"
+    },
+    "2026-12-20": {
+     "type": "Airbus A321",
+     "reg": "SX-GRA"
+    }
+   },
+   "type_count": {
+    "Airbus A321": 7
+   },
+   "mixed_fleet": false,
+   "fetched": "2026-12-21"
+  }
+ },
+ "GQ900": {
+  "2026-12-14_2026-12-20": {
+   "pair": "LFPG-LGAV",
+   "prio": 0,
+   "legs": 7,
+   "per_day": {
+    "2026-12-14": {
+     "type": "Airbus A320",
+     "reg": "SX-GRB"
+    },
+    "2026-12-15": {
+     "type": "Airbus A320 NEO",
+     "reg": "SX-WEB"
+    },
+    "2026-12-16": {
+     "type": "Airbus A321",
+     "reg": "SX-GRB"
+    },
+    "2026-12-17": {
+     "type": "Airbus A320",
+     "reg": "SX-GRA"
+    },
+    "2026-12-18": {
+     "type": "Airbus A321",
+     "reg": "SX-GRB"
+    },
+    "2026-12-19": {
+     "type": "Airbus A321",
+     "reg": "SX-GRA"
+    },
+    "2026-12-20": {
+     "type": "Airbus A320",
+     "reg": "SX-GRB"
+    }
+   },
+   "type_count": {
+    "Airbus A320": 3,
+    "Airbus A320 NEO": 1,
+    "Airbus A321": 3
+   },
+   "mixed_fleet": true,
+   "fetched": "2026-12-21"
+  }
+ },
+ "IB1179": {
+  "2026-12-14_2026-12-20": {
+   "pair": "LEMD-LFLL",
+   "prio": 0,
+   "legs": 7,
+   "per_day": {
+    "2026-12-14": {
+     "type": "Regional-Jet",
+     "reg": "EC-LJT"
+    },
+    "2026-12-15": {
+     "type": "Bombardier CRJX",
+     "reg": "EC-MTZ"
+    },
+    "2026-12-16": {
+     "type": "Bombardier CRJX",
+     "reg": "EC-MJQ"
+    },
+    "2026-12-17": {
+     "type": "Regional-Jet",
+     "reg": "EC-OOR"
+    },
+    "2026-12-18": {
+     "type": "Regional-Jet",
+     "reg": "EC-MVZ"
+    },
+    "2026-12-19": {
+     "type": "Regional-Jet",
+     "reg": "EC-OSN"
+    },
+    "2026-12-20": {
+     "type": "Bombardier CRJX",
+     "reg": "EC-MTO"
+    }
+   },
+   "type_count": {
+    "Regional-Jet": 4,
+    "Bombardier CRJX": 3
+   },
+   "mixed_fleet": true,
+   "fetched": "2026-12-21"
+  }
+ },
+ "IB1199": {}
 }
