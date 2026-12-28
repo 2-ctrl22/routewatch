@@ -1321,5 +1321,165 @@
   "airline": "KLM",
   "built": "2003-09-15",
   "fetched": "2026-12-21"
+ },
+ "PH-BKR": {
+  "reg": "PH-BKR",
+  "model": "B781",
+  "typeCode": "Boeing 787-10",
+  "airline": "KLM",
+  "built": "2025-08-26",
+  "fetched": "2026-12-28"
+ },
+ "PH-BKO": {
+  "reg": "PH-BKO",
+  "model": "B781",
+  "typeCode": "Boeing 787-10",
+  "airline": "KLM",
+  "built": null,
+  "fetched": "2026-12-28"
+ },
+ "PH-BKP": {
+  "reg": "PH-BKP",
+  "model": "B781",
+  "typeCode": "Boeing 787-10",
+  "airline": "KLM",
+  "built": null,
+  "fetched": "2026-12-28"
+ },
+ "PH-BHF": {
+  "reg": "PH-BHF",
+  "model": "B789",
+  "typeCode": "Boeing 787-9",
+  "airline": "KLM",
+  "built": "2016-04-08",
+  "fetched": "2026-12-28"
+ },
+ "D-AILF": {
+  "reg": "D-AILF",
+  "model": "A319",
+  "typeCode": "Airbus A319",
+  "airline": "Lufthansa",
+  "built": "1996-11-29",
+  "fetched": "2026-12-28"
+ },
+ "D-AILC": {
+  "reg": "D-AILC",
+  "model": "A319",
+  "typeCode": "Airbus A319",
+  "airline": "Lufthansa",
+  "built": "1996-08-28",
+  "fetched": "2026-12-28"
+ },
+ "D-AIBF": {
+  "reg": "D-AIBF",
+  "model": "A319",
+  "typeCode": "Airbus A319",
+  "airline": "Lufthansa",
+  "built": "2011-07-29",
+  "fetched": "2026-12-28"
+ },
+ "EC-MQE": {
+  "reg": "EC-MQE",
+  "model": "A320",
+  "typeCode": "Airbus A320",
+  "airline": "Vueling",
+  "built": "2017-02-10",
+  "fetched": "2026-12-28"
+ },
+ "EC-MFM": {
+  "reg": "EC-MFM",
+  "model": "A320",
+  "typeCode": "Airbus A320",
+  "airline": "Vueling",
+  "built": "2015-04-09",
+  "fetched": "2026-12-28"
+ },
+ "EC-OGC": {
+  "reg": "EC-OGC",
+  "model": "A320",
+  "typeCode": "Airbus A320",
+  "airline": "Vueling",
+  "built": "2006-09-05",
+  "fetched": "2026-12-28"
+ },
+ "G-EZOP": {
+  "reg": "G-EZOP",
+  "model": "A320",
+  "typeCode": "Airbus A320",
+  "airline": "easyJet",
+  "built": "2015-05-27",
+  "fetched": "2026-12-28"
+ },
+ "G-UZMC": {
+  "reg": "G-UZMC",
+  "model": "A21N",
+  "typeCode": "Airbus A321",
+  "airline": "easyJet",
+  "built": "2018-10-04",
+  "fetched": "2026-12-28"
+ },
+ "PH-EZX": {
+  "reg": "PH-EZX",
+  "model": "E190",
+  "typeCode": "Embraer 190",
+  "airline": "KLM Cityhopper",
+  "built": null,
+  "fetched": "2026-12-28"
+ },
+ "PH-EZE": {
+  "reg": "PH-EZE",
+  "model": "E190",
+  "typeCode": "Embraer 190",
+  "airline": "KLM Cityhopper",
+  "built": null,
+  "fetched": "2026-12-28"
+ },
+ "PH-BQD": {
+  "reg": "PH-BQD",
+  "model": "B772",
+  "typeCode": "Boeing 777",
+  "airline": "KLM",
+  "built": "2003-12-12",
+  "fetched": "2026-12-28"
+ },
+ "PH-BVN": {
+  "reg": "PH-BVN",
+  "model": "B773",
+  "typeCode": "Boeing 777",
+  "airline": "KLM",
+  "built": "2015-02-12",
+  "fetched": "2026-12-28"
+ },
+ "PH-BVF": {
+  "reg": "PH-BVF",
+  "model": "B773",
+  "typeCode": "Boeing 777",
+  "airline": "KLM",
+  "built": "2011-01-17",
+  "fetched": "2026-12-28"
+ },
+ "PH-BHA": {
+  "reg": "PH-BHA",
+  "model": "B789",
+  "typeCode": "Boeing 787-9",
+  "airline": "KLM",
+  "built": "2015-10-14",
+  "fetched": "2026-12-28"
+ },
+ "PH-BHE": {
+  "reg": "PH-BHE",
+  "model": "B789",
+  "typeCode": "Boeing 787-9",
+  "airline": "KLM",
+  "built": "2016-03-15",
+  "fetched": "2026-12-28"
+ },
+ "PH-BKL": {
+  "reg": "PH-BKL",
+  "model": "B781",
+  "typeCode": "Boeing 787-10",
+  "airline": "KLM",
+  "built": "2022-06-10",
+  "fetched": "2026-12-28"
  }
 }
